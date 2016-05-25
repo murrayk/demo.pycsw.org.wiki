@@ -30,6 +30,14 @@ $ python ./pycsw/wsgi.py
 # See that it works!
 $ curl http://localhost:8000/?service=CSW&version=2.0.2&request=GetCapabilities
 ```
+optional - start the node proxy server to point to the csw url
+
+```
+cd www
+node index.js -p 8070 -c 'http://localhost:8000/csw'
+```
+-p : the port to serve the www directory
+-c : the url for the pycsw server.
 
 
 
