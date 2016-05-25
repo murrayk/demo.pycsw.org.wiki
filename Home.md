@@ -39,5 +39,7 @@ node index.js -p 8070 -c 'http://localhost:8000/csw'
 -p : the port to serve the www directory
 -c : the url for the pycsw server.
 
+open a browser point to
 
+http://localhost:8070/viewer/index.html
 
